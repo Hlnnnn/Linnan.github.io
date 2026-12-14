@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://hlnnnn.github.io/Linnan.github.io/sitemap-index.xml
